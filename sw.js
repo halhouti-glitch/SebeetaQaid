@@ -1,4 +1,4 @@
-const CACHE = "sebeeta-v21";
+const CACHE = "sebeeta-v22";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json"];
 
 self.addEventListener("install", (e) => {
