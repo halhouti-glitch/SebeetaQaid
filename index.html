@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0f1115" />
+<title>Sebeeta Score</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1 data-i18n="appName">Sebeeta Score</h1>
+  <div class="topbar-actions">
+    <button id="langToggleBtn" class="ghost" data-i18n="langToggle">العربية</button>
+    <button id="newGameBtn" class="ghost" data-i18n="newGame">New game</button>
+  </div>
+</header>
+
+<main>
+  <section id="playersSection">
+    <h2><span data-i18n="players">Players</span> <span class="muted small" data-i18n="playersEditable">— editable anytime</span></h2>
+    <div id="playersList"></div>
+  </section>
+
+  <section id="scoreboard">
+    <div id="dealerBadge" class="dealer hidden"></div>
+    <div class="scrollx">
+      <table id="scoreTable">
+        <thead>
+          <tr id="headRow"></tr>
+          <tr id="totalRow" class="totals"></tr>
+        </thead>
+        <tbody id="roundsBody"></tbody>
+      </table>
+    </div>
+    <p id="emptyHint" class="muted" data-i18n="emptyHint">No rounds yet — tap + Add round below.</p>
+  </section>
+
+  <div id="loserBanner" class="banner hidden"></div>
+</main>
+
+<button id="addRoundBtn" class="fab" data-i18n="addRound">+ Add round</button>
+
+<!-- Add Round Modal -->
+<div id="modal" class="modal hidden" aria-hidden="true">
+  <div class="sheet">
+    <header class="sheet-head">
+      <h2><span id="modalTitlePrefix">Round</span> <span id="roundNum"></span></h2>
+      <div class="head-actions">
+        <button id="saveRoundBtn" class="primary" disabled>Save round</button>
+        <button id="resetRoundBtn" class="ghost danger-text" data-i18n="reset">Reset</button>
+        <button id="closeModalBtn" class="ghost" data-i18n="cancel">Cancel</button>
+      </div>
+    </header>
+
+    <div class="round-checks">
+      <span id="heartsStatus" class="status"></span><span class="check-sep">,</span> <span id="poolStatus" class="status"></span>
+    </div>
+
+    <section class="block">
+      <div id="playerBoxes"></div>
+    </section>
+  </div>
+</div>
+
+<!-- Round Details Modal -->
+<div id="detailsModal" class="modal hidden" aria-hidden="true">
+  <div class="sheet">
+    <header class="sheet-head">
+      <h2><span data-i18n="round">Round</span> <span id="detailsRoundNum"></span></h2>
+      <button id="closeDetailsBtn" class="ghost" data-i18n="close">Close</button>
+    </header>
+    <section class="block">
+      <h3 data-i18n="declared">Declared</h3>
+      <div id="detailsDeclared" class="chips"></div>
+    </section>
+    <section class="block">
+      <h3 data-i18n="perPlayer">Per player</h3>
+      <div id="detailsTable" class="details-table"></div>
+    </section>
+    <footer class="sheet-foot">
+      <div class="btn-row">
+        <button id="editRoundBtn" class="primary" data-i18n="edit">Edit</button>
+        <button id="deleteRoundBtn" class="danger" data-i18n="deleteBtn">Delete</button>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(()=>{}));
+  }
+</script>
+</body>
+</html>

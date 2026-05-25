@@ -1,0 +1,55 @@
+﻿key,category,english,arabic,notes
+appName,Header,Block 3 - Sebeeta,بلوك 3 - سبيتة,
+newGame,Header,New game,داس جديد,
+newGameConfirm,Header,Start a new game? Current scores will be cleared (player names kept).,داس جديد؟ سيتم مسح النتائج الحالية (تبقى أسماء اللاعبين).,Native OS dialog; only the message follows the toggle
+langToggle,Header,العربية,English,Button shows the OTHER language. EN col = label when EN is active. AR col = label when AR is active.
+players,Players,Players,اللاعبين,
+playersEditable,Players,— editable anytime,— قابل للتعديل,Grammar nit: could be قابلة للتعديل (feminine plural) to agree with اللاعبون
+emptyHint,Players,No rounds yet — tap + Add round below.,لا توجد جولات بعد — اضغط + إضافة جولة في الأسفل.,
+addRound,FAB,#NAME?,#NAME?,
+dealerNext,Scoreboard,Dealer:,الشيال:,
+dealerBadge,Scoreboard,D,ش,Single-letter chip on dealer's column. م = first letter of موزع
+dealerTooltip,Scoreboard,Dealer,الشيال,
+declaredTip,Scoreboard,Declared:,معلون:,
+roundDetailsTip,Scoreboard,Tap to see round details,اضغط لمشاهدة تفاصيل الجولة,
+total,Scoreboard,Total,المجموع,
+gameOver,Scoreboard,{player} reached {score} — game over.,وصل {player} إلى {score} — طلع الداس.,{player} and {score} are placeholders — keep them as-is
+round,Modal,Round,جولة,
+editRound,Modal,Edit round,تعديل الجولة,
+reset,Modal,Reset,مسح,
+resetConfirm,Modal,Reset all entries for this round?,مسح كل النقاط لهذه الجولة؟,
+cancel,Modal,Cancel,إلغاء,
+declaredTitle,Modal,Declared this round (doubles that card),معلون هذه الجولة (يضاعف قيمة البطاقة),
+perPlayer,Modal,Per player,لكل لاعب,
+heartsLabel,Modal,Hearts ♥,حواس ♥,
+took,Modal,Took,اكل,
+minus,Modal,Minus,ماينس,
+minusApplied,Modal,Minus (−10),ماينس (−10),
+heartsStatus,Modal,Hearts: {sum} / {total},الحواس: {sum} / {total},Placeholders {sum} {total}
+poolStatus,Modal,Round pool: {pool} / {expected},مجموع الجولة: {pool} / {expected},Placeholders {pool} {expected}
+saveRound,Modal,Save round,سجل الجولة,
+saveChanges,Modal,Save changes,سجل التغييرات,
+scoreMinus,Modal,(Minus),(ماينس),Appears next to a −10 score in the live preview and details
+inconsistentNote,Modal,Marked Minus but took {pts} pts.,"ما يصير تحط ""ماينس"" وماكل {pts} نقطة.","Placeholder {pts}. Could rephrase ""موسوم"" to ""محدَّد"" or other"
+errHeartsRange,Validation,Each hearts count must be an integer 0–13.,يجب أن يكون عدد الحواس لكل لاعب رقماً صحيحاً بين 0 و13.,
+errHeartsSum,Validation,Hearts must sum to {total} (currently {sum}).,يجب أن يكون مجموع الحواس {total} (حالياً {sum}).,Placeholders {total} {sum}
+errSpecialUnassigned,Validation,{name} unassigned.,{name} غير مخصص.,Placeholder {name} = card name
+errMinusInconsistent,Validation,{player} marked Minus but took cards.,"{player} ما يصير ""ماينس"" وماكل.",Placeholder {player}
+close,Details,Close,إغلاق,
+declared,Details,Declared,معلون,
+none,Details,None,لا شيء,
+player,Details,Player,اللاعب,
+hearts,Details,Hearts,الحواس,
+score,Details,Score,القيد,
+tookColon,Details,Took:,اكل:,
+edit,Details,Edit,تعديل,
+deleteBtn,Details,Delete,مسح,
+deleteConfirm,Details,Delete round {n}? This can't be undone.,مسح الجولة {n}؟ لا يمكن التراجع.,Placeholder {n}
+qos,Cards,Q♠,Q♠,Suit glyph kept universal — translate only if you want
+ten,Cards,10♦,10♦,Suit glyph kept universal — translate only if you want
+cjok,Cards,Joker,جيكر,
+bjok,Cards,Moker,ميكر,
+heartsDec,ARIA,{p} hearts decrease,إنقاص حواس {p},"Screen reader label, invisible. Placeholder {p} = player name"
+heartsInc,ARIA,{p} hearts increase,زيادة حواس {p},"Screen reader label, invisible. Placeholder {p}"
+heartsAria,ARIA,{p} hearts,حواس {p},"Screen reader label, invisible. Placeholder {p}"
+playerNameAria,ARIA,Player {i+1} name,اسم اللاعب {i+1},"Screen reader label, invisible. {i+1} = 1..6"
